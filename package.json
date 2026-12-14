@@ -1,0 +1,19 @@
+{
+  "name": "zillow-mcp",
+  "version": "0.1.0",
+  "description": "Self-hosted MCP server for Zillow Research public housing data (ZHVI, ZORI, inventory, sales).",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test test/"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "license": "MIT",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  }
+}

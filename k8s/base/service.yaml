@@ -1,0 +1,19 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: zillow-mcp
+  namespace: zillow-mcp
+  labels:
+    app.kubernetes.io/name: zillow-mcp
+  annotations:
+    # Tailscale operator exposes this on the tailnet as http://zillow-mcp/
+    tailscale.com/expose: "true"
+    tailscale.com/hostname: zillow-mcp
+spec:
+  type: ClusterIP
+  ports:
+    - name: http
+      port: 80
+      targetPort: http
+  selector:
+    app.kubernetes.io/name: zillow-mcp
