@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: zillow-mcp
-          image: ghcr.io/oseitutu90/zillow-mcp:latest
+          image: ghcr.io/oseitutu90/zillow-mcp:55400dd
           imagePullPolicy: Always
           ports:
             - name: http
